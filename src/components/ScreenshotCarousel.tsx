@@ -13,6 +13,8 @@ export type ProductScreenshot = {
   alt: string
   label: string
   src: string
+  width: number
+  height: number
 }
 
 type ScreenshotCarouselProps = {
@@ -48,7 +50,7 @@ export function ScreenshotCarousel({
       opts={{ align: "start", loop: true }}
       setApi={setApi}
       tabIndex={0}
-      aria-label="microfeed administration interface screenshots"
+      aria-label="microfeed product screenshots"
     >
       <CarouselContent className="-ml-0">
         {screenshots.map((screenshot, index) => (
@@ -61,8 +63,8 @@ export function ScreenshotCarousel({
               <img
                 src={screenshot.src}
                 alt={screenshot.alt}
-                width="3206"
-                height="2160"
+                width={screenshot.width}
+                height={screenshot.height}
                 loading={index === 0 ? "eager" : "lazy"}
                 decoding="async"
               />

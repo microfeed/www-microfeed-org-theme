@@ -827,6 +827,15 @@
     width: 100%;
   }
 
+  .product-carousel-slide {
+    aspect-ratio: 3192 / 2238;
+  }
+
+  .product-carousel-slide img {
+    height: 100%;
+    object-fit: contain;
+  }
+
   .product-carousel-arrow {
     z-index: 2;
     top: 50%;
